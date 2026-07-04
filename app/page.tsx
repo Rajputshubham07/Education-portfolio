@@ -516,7 +516,62 @@ export default function Home() {
                 </h2>
               </Reveal>
               <Reveal delay={160}>
-                <p className="text-ice-200 mb-10">{t("contact.body")}</p>
+                <p className="text-ice-200 mb-8">{t("contact.body")}</p>
+              </Reveal>
+              <Reveal delay={200}>
+                <form
+                  action="https://api.web3forms.com/submit"
+                  method="POST"
+                  className="mt-2 mb-8 p-6 rounded-2xl border border-ink-3 bg-ink-1/40 backdrop-blur-md space-y-4 pointer-events-auto shadow-[0_8px_32px_rgba(0,0,0,0.4)]"
+                >
+                  <input
+                    type="hidden"
+                    name="access_key"
+                    value="67501ee1-c86c-4ff0-9769-fea8f6d37f17"
+                  />
+                  <div>
+                    <label className="block text-xs font-mono uppercase tracking-wider text-ice-300 mb-1.5">
+                      Name
+                    </label>
+                    <input
+                      type="text"
+                      name="name"
+                      required
+                      placeholder="Your Name"
+                      className="w-full px-4 py-2.5 rounded-lg border border-ink-3 bg-ink-2/65 text-ice-50 placeholder-ice-500/50 text-sm focus:outline-none focus:ring-2 focus:ring-ice-400 transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-mono uppercase tracking-wider text-ice-300 mb-1.5">
+                      Email Address
+                    </label>
+                    <input
+                      type="email"
+                      name="email"
+                      required
+                      placeholder="name@example.com"
+                      className="w-full px-4 py-2.5 rounded-lg border border-ink-3 bg-ink-2/65 text-ice-50 placeholder-ice-500/50 text-sm focus:outline-none focus:ring-2 focus:ring-ice-400 transition-all"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-mono uppercase tracking-wider text-ice-300 mb-1.5">
+                      Message
+                    </label>
+                    <textarea
+                      name="message"
+                      required
+                      rows={4}
+                      placeholder="Write your message here..."
+                      className="w-full px-4 py-2.5 rounded-lg border border-ink-3 bg-ink-2/65 text-ice-50 placeholder-ice-500/50 text-sm focus:outline-none focus:ring-2 focus:ring-ice-400 transition-all resize-none"
+                    ></textarea>
+                  </div>
+                  <button
+                    type="submit"
+                    className="frost-btn frost-btn--primary w-full justify-center !py-3 font-semibold"
+                  >
+                    Submit Form
+                  </button>
+                </form>
               </Reveal>
               <Reveal delay={240}>
                 <div className="flex flex-wrap gap-3 pointer-events-auto">
